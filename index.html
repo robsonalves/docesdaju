@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Doces da Ju | Confeitaria Caseira em Guarulhos - Bolos, Fatias e Tortas sob Encomenda</title>
-  <meta name="description" content="Doces da Ju - Confeitaria artesanal em Jardim Álamo, Guarulhos/SP. Bolos decorados, fatias recheadas, tortas, travessas, cones trufados e brigadeiros sob encomenda. Peça pelo WhatsApp!">
+  <title>Doces da Ju | Bolos, Fatias e Tortas em Guarulhos</title>
+  <meta name="description" content="Confeitaria caseira no Jardim Álamo, em Guarulhos. Bolos decorados, fatias recheadas, tortas, travessas e cones trufados sob encomenda. Peça pelo WhatsApp!">
   <meta name="keywords" content="confeitaria guarulhos, doces sob encomenda, brigadeiro gourmet, torta artesanal, bolo decorado, fatia de bolo, bolo na marmitinha, doces para festa, confeitaria caseira, doces jardim álamo, encomenda de doces guarulhos">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Doces da Ju">
@@ -14,7 +14,10 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Doces da Ju | Confeitaria Caseira em Guarulhos">
   <meta property="og:description" content="Confeitaria artesanal em Guarulhos/SP. Bolos decorados, fatias recheadas, tortas e sobremesas sob encomenda. Peça pelo WhatsApp!">
-  <meta property="og:image" content="https://docinhosdaju.com.br/img/logo.jpg">
+  <meta property="og:image" content="https://docinhosdaju.com.br/img/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fatias de bolo e travessa da Doces da Ju">
   <meta property="og:url" content="https://docinhosdaju.com.br/">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Doces da Ju">
@@ -23,13 +26,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Doces da Ju | Confeitaria Caseira em Guarulhos">
   <meta name="twitter:description" content="Confeitaria artesanal em Guarulhos/SP. Bolos, fatias recheadas, tortas e sobremesas sob encomenda.">
-  <meta name="twitter:image" content="https://docinhosdaju.com.br/img/logo.jpg">
+  <meta name="twitter:image" content="https://docinhosdaju.com.br/img/compartilhar.jpg">
 
   <link rel="icon" type="image/jpeg" href="img/favicon.jpg">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/logo.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"></noscript>
   <style>
     :root {
       --chocolate: #2C1A0E;
@@ -737,7 +742,7 @@
       animation: wiggle 0.5s ease;
     }
 
-    .feature h4 {
+    .feature h3 {
       font-family: 'Cormorant Garamond', serif;
       color: var(--chocolate);
       margin-bottom: 0.4rem;
@@ -907,7 +912,7 @@
       transform: scale(1.2);
     }
 
-    .location-card h4 {
+    .location-card h3 {
       font-family: 'Cormorant Garamond', serif;
       color: var(--chocolate);
       font-size: 1.2rem;
@@ -1041,7 +1046,7 @@
     }
 
     .footer-links a {
-      color: rgba(253,246,236,0.45);
+      color: rgba(253,246,236,0.75);
       text-decoration: none;
       font-size: 0.85rem;
       transition: all 0.3s;
@@ -1057,7 +1062,7 @@
       padding-top: 2rem;
       border-top: 1px solid rgba(253,246,236,0.06);
       font-size: 0.78rem;
-      color: rgba(253,246,236,0.3);
+      color: rgba(253,246,236,0.7);
     }
 
     .footer-social {
@@ -1180,38 +1185,51 @@
   </style>
   <!-- Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Bakery",
-    "name": "Doces da Ju",
-    "description": "Confeitaria artesanal em Guarulhos/SP. Bolos decorados, fatias recheadas, tortas, travessas, cones trufados e brigadeiros sob encomenda.",
-    "url": "https://docinhosdaju.com.br",
-    "image": "https://docinhosdaju.com.br/img/logo.jpg",
-    "telephone": "+5511950750469",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Guarulhos",
-      "addressRegion": "SP",
-      "addressCountry": "BR",
-      "streetAddress": "Jardim Álamo"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://docinhosdaju.com.br/#site",
+      "url": "https://docinhosdaju.com.br/",
+      "name": "Doces da Ju",
+      "alternateName": "Docinhos da Ju",
+      "inLanguage": "pt-BR"
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -23.44,
-      "longitude": -46.53
-    },
-    "sameAs": [
-      "https://instagram.com/__docinhosdajuu__/"
-    ],
-    "priceRange": "$$",
-    "servesCuisine": "Confeitaria",
-    "hasMenu": false,
-    "acceptsReservations": true,
-    "areaServed": {
-      "@type": "City",
-      "name": "Guarulhos"
+    {
+      "@type": "Bakery",
+      "@id": "https://docinhosdaju.com.br/#confeitaria",
+      "name": "Doces da Ju",
+      "alternateName": "Docinhos da Ju",
+      "description": "Confeitaria caseira em Guarulhos/SP. Bolos decorados, fatias recheadas, tortas, travessas, cones trufados e brigadeiros sob encomenda.",
+      "url": "https://docinhosdaju.com.br/",
+      "logo": "https://docinhosdaju.com.br/img/logo.jpg",
+      "image": [
+        "https://docinhosdaju.com.br/img/compartilhar.jpg",
+        "https://docinhosdaju.com.br/img/fatia-kinder-800.webp",
+        "https://docinhosdaju.com.br/img/travessa-morangonoffe-800.webp",
+        "https://docinhosdaju.com.br/img/fatia-chocomousse-800.webp"
+      ],
+      "telephone": "+5511950750469",
+      "priceRange": "$$",
+      "servesCuisine": "Confeitaria",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jardim Álamo",
+        "addressLocality": "Guarulhos",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Guarulhos"
+      },
+      "sameAs": [
+        "https://instagram.com/__docinhosdajuu__/"
+      ]
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>
@@ -1256,7 +1274,7 @@
         <img src="img/logo.jpg" alt="Doces da Ju - Confeitaria Caseira" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
       </div>
       <h1>Doces da Ju</h1>
-      <div class="subtitle">Confeitaria Caseira</div>
+      <div class="subtitle">Confeitaria Caseira em Guarulhos</div>
       <div class="hero-divider"></div>
       <p>A cada encomenda, muito amor e dedicação<br>para deixar sua vida mais doce!</p>
       <div class="cta-buttons">
@@ -1284,43 +1302,43 @@
     </div>
     <div class="gallery-grid">
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Fatia%20Kinder" class="gallery-item animate-on-scroll delay-1" target="_blank" rel="noopener" aria-label="Encomendar Fatia Kinder pelo WhatsApp">
-        <img src="img/fatia-kinder.jpg" alt="Fatia de bolo Kinder com Nutella" width="800" height="1064" loading="lazy">
+        <img src="img/fatia-kinder-800.webp" srcset="img/fatia-kinder-400.webp 400w, img/fatia-kinder-800.webp 800w" sizes="(max-width: 768px) 50vw, 400px" alt="Fatia de bolo Kinder com Nutella" width="800" height="1064" loading="lazy">
         <div class="gallery-overlay"><span>Fatia Kinder</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Travessa%20Morangonoffe" class="gallery-item animate-on-scroll delay-2" target="_blank" rel="noopener" aria-label="Encomendar Travessa Morangonoffe pelo WhatsApp">
-        <img src="img/travessa-morangonoffe.jpg" style="object-position:50% 100%" alt="Travessa Morangonoffe com morangos" width="800" height="1067" loading="lazy">
+        <img src="img/travessa-morangonoffe-800.webp" srcset="img/travessa-morangonoffe-400.webp 400w, img/travessa-morangonoffe-800.webp 800w" sizes="(max-width: 768px) 50vw, 400px" style="object-position:50% 100%" alt="Travessa Morangonoffe com morangos" width="800" height="1067" loading="lazy">
         <div class="gallery-overlay"><span>Travessa Morangonoffe</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Fatia%20Chocomousse" class="gallery-item animate-on-scroll delay-3" target="_blank" rel="noopener" aria-label="Encomendar Fatia Chocomousse pelo WhatsApp">
-        <img src="img/fatia-chocomousse.jpg" alt="Fatia de bolo Chocomousse" width="800" height="800" loading="lazy">
+        <img src="img/fatia-chocomousse-800.webp" srcset="img/fatia-chocomousse-400.webp 400w, img/fatia-chocomousse-800.webp 800w" sizes="(max-width: 768px) 50vw, 400px" alt="Fatia de bolo Chocomousse" width="800" height="800" loading="lazy">
         <div class="gallery-overlay"><span>Fatia Chocomousse</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Bolo%20Decorado" class="gallery-item animate-on-scroll delay-1" target="_blank" rel="noopener" aria-label="Encomendar Bolo Decorado pelo WhatsApp">
-        <img src="img/bolo-natal.jpg" style="object-position:50% 100%" alt="Bolo decorado com tema de Natal" width="689" height="800" loading="lazy">
+        <img src="img/bolo-natal-800.webp" srcset="img/bolo-natal-400.webp 400w, img/bolo-natal-800.webp 689w" sizes="(max-width: 768px) 50vw, 400px" style="object-position:50% 100%" alt="Bolo decorado com tema de Natal" width="689" height="800" loading="lazy">
         <div class="gallery-overlay"><span>Bolo Decorado</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Fatias%20na%20Marmitinha" class="gallery-item animate-on-scroll delay-2" target="_blank" rel="noopener" aria-label="Encomendar Fatias na Marmitinha pelo WhatsApp">
-        <img src="img/fatia-marmitinha.jpg" alt="Fatias de bolo na marmitinha para festas" width="800" height="1067" loading="lazy">
+        <img src="img/fatia-marmitinha-800.webp" srcset="img/fatia-marmitinha-400.webp 400w, img/fatia-marmitinha-800.webp 800w" sizes="(max-width: 768px) 50vw, 400px" alt="Fatias de bolo na marmitinha para festas" width="800" height="1067" loading="lazy">
         <div class="gallery-overlay"><span>Fatias na Marmitinha</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Cones%20Trufados" class="gallery-item animate-on-scroll delay-3" target="_blank" rel="noopener" aria-label="Encomendar Cones Trufados pelo WhatsApp">
-        <img src="img/cones-trufados.jpg" alt="Cones Trufados" width="609" height="800" loading="lazy">
+        <img src="img/cones-trufados-800.webp" srcset="img/cones-trufados-400.webp 400w, img/cones-trufados-800.webp 609w" sizes="(max-width: 768px) 50vw, 400px" alt="Cones Trufados" width="609" height="800" loading="lazy">
         <div class="gallery-overlay"><span>Cones Trufados</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Sonho%20de%20Valsa" class="gallery-item animate-on-scroll delay-1" target="_blank" rel="noopener" aria-label="Encomendar Sonho de Valsa pelo WhatsApp">
-        <img src="img/sonho-de-valsa.jpg" alt="Sobremesa Sonho de Valsa" width="799" height="800" loading="lazy">
+        <img src="img/sonho-de-valsa-800.webp" srcset="img/sonho-de-valsa-400.webp 400w, img/sonho-de-valsa-800.webp 799w" sizes="(max-width: 768px) 50vw, 400px" alt="Sobremesa Sonho de Valsa" width="799" height="800" loading="lazy">
         <div class="gallery-overlay"><span>Sonho de Valsa</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Torta%20Ouro%20Branco" class="gallery-item animate-on-scroll delay-2" target="_blank" rel="noopener" aria-label="Encomendar Torta Ouro Branco pelo WhatsApp">
-        <img src="img/torta-ouro-branco.jpg" alt="Torta Ouro Branco" width="800" height="791" loading="lazy">
+        <img src="img/torta-ouro-branco-800.webp" srcset="img/torta-ouro-branco-400.webp 400w, img/torta-ouro-branco-800.webp 800w" sizes="(max-width: 768px) 50vw, 400px" alt="Torta Ouro Branco" width="800" height="791" loading="lazy">
         <div class="gallery-overlay"><span>Torta Ouro Branco</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Mousse%20de%20Lim%C3%A3o" class="gallery-item animate-on-scroll delay-3" target="_blank" rel="noopener" aria-label="Encomendar Mousse de Limão pelo WhatsApp">
-        <img src="img/mousse-limao.jpg" alt="Mousse de Limão" width="800" height="796" loading="lazy">
+        <img src="img/mousse-limao-800.webp" srcset="img/mousse-limao-400.webp 400w, img/mousse-limao-800.webp 800w" sizes="(max-width: 768px) 50vw, 400px" alt="Mousse de Limão" width="800" height="796" loading="lazy">
         <div class="gallery-overlay"><span>Mousse de Limão</span></div>
       </a>
       <a href="https://wa.me/5511950750469?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20gostaria%20de%20encomendar%3A%20Morango%20com%20Nutella" class="gallery-item animate-on-scroll delay-1" target="_blank" rel="noopener" aria-label="Encomendar Morango com Nutella pelo WhatsApp">
-        <img src="img/torta-morango-nutella.jpg" alt="Torta de Morango com Nutella" width="648" height="800" loading="lazy">
+        <img src="img/torta-morango-nutella-800.webp" srcset="img/torta-morango-nutella-400.webp 400w, img/torta-morango-nutella-800.webp 648w" sizes="(max-width: 768px) 50vw, 400px" alt="Torta de Morango com Nutella" width="648" height="800" loading="lazy">
         <div class="gallery-overlay"><span>Morango com Nutella</span></div>
       </a>
       <a href="https://instagram.com/__docinhosdajuu__/" class="gallery-more animate-on-scroll delay-2" target="_blank" rel="noopener">
@@ -1363,28 +1381,28 @@
         <span class="section-badge">Nossa História</span>
         <h2 class="section-title" style="text-align:left">Feito com Amor</h2>
         <div class="section-divider" style="margin:0 0 2rem 0"></div>
-        <p>A Doces da Ju nasceu da paixão por confeitaria e do desejo de adoçar momentos especiais. Cada doce é preparado artesanalmente, com ingredientes de qualidade e muita dedicação.</p>
+        <p>A Doces da Ju, também conhecida como Docinhos da Ju, nasceu da paixão por confeitaria e do desejo de adoçar momentos especiais. Cada doce é preparado artesanalmente, com ingredientes de qualidade e muita dedicação.</p>
         <p>Atendemos encomendas para festas, eventos, presentes e para quem quer se deliciar no dia a dia. Para comemorações, as fatias na marmitinha já vão prontas para servir, sem se preocupar com cortes. Nosso diferencial é o cuidado em cada detalhe, do preparo à entrega.</p>
       </div>
       <div class="about-features animate-on-scroll slide-right">
         <div class="feature">
           <span class="feature-icon">&#10024;</span>
-          <h4>Artesanal</h4>
+          <h3>Artesanal</h3>
           <p>Cada doce feito à mão com ingredientes selecionados</p>
         </div>
         <div class="feature">
           <span class="feature-icon">&#128150;</span>
-          <h4>Com Amor</h4>
+          <h3>Com Amor</h3>
           <p>Dedicação em cada encomenda para surpreender você</p>
         </div>
         <div class="feature">
           <span class="feature-icon">&#127881;</span>
-          <h4>Sob Encomenda</h4>
+          <h3>Sob Encomenda</h3>
           <p>Personalizamos para sua festa ou evento especial</p>
         </div>
         <div class="feature">
           <span class="feature-icon">&#128666;</span>
-          <h4>Entrega</h4>
+          <h3>Entrega</h3>
           <p>Entregamos na região de Guarulhos e arredores</p>
         </div>
       </div>
@@ -1402,17 +1420,17 @@
       <div class="location-cards">
         <div class="location-card animate-on-scroll delay-1">
           <span class="location-card-icon">&#128205;</span>
-          <h4>Localização</h4>
+          <h3>Localização</h3>
           <p>Jardim Álamo<br>Guarulhos - SP</p>
         </div>
         <div class="location-card animate-on-scroll delay-2">
           <span class="location-card-icon">&#128241;</span>
-          <h4>WhatsApp</h4>
+          <h3>WhatsApp</h3>
           <p><a href="https://wa.me/5511950750469" target="_blank" rel="noopener">(11) 95075-0469</a></p>
         </div>
         <div class="location-card animate-on-scroll delay-3">
           <span class="location-card-icon">&#128247;</span>
-          <h4>Instagram</h4>
+          <h3>Instagram</h3>
           <p><a href="https://instagram.com/__docinhosdajuu__/" target="_blank" rel="noopener">@__docinhosdajuu__</a></p>
         </div>
       </div>
