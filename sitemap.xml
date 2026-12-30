@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://docinhosdaju.com.br/</loc>
     <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/fatia-kinder-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/travessa-morangonoffe-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/fatia-chocomousse-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/bolo-natal-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/fatia-marmitinha-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/cones-trufados-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/sonho-de-valsa-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/torta-ouro-branco-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/mousse-limao-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://docinhosdaju.com.br/img/torta-morango-nutella-800.webp</image:loc></image:image>
   </url>
 </urlset>
